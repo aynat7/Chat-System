@@ -1,0 +1,19 @@
+# Java compiled files
+*.class
+
+# Maven
+target/
+
+# IDE
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Runtime file uploads
+/shared_files/

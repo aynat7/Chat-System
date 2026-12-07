@@ -1,0 +1,137 @@
+.root {
+    -fx-accent: #1a73e8;
+    -fx-focus-color: #1a73e8;
+    -fx-font-family: 'Nyala', 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+/* Backgrounds */
+.main-container {
+    -fx-background-color: linear-gradient(to bottom right, #ffffff, #f8f9fa);
+}
+
+.login-card {
+    -fx-background-color: white;
+    -fx-background-radius: 12px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 15, 0, 0, 5);
+    -fx-padding: 30px;
+}
+
+/* Typography */
+.title-label {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1a73e8;
+}
+
+.subtitle-label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #5f6368;
+}
+
+/* Input Fields */
+.text-field, .password-field {
+    -fx-background-color: #f1f3f4;
+    -fx-background-radius: 8px;
+    -fx-border-color: transparent;
+    -fx-border-width: 2px;
+    -fx-border-radius: 8px;
+    -fx-padding: 10px 15px;
+    -fx-prompt-text-fill: #80868b;
+    -fx-transition: 0.2s;
+}
+
+.text-field:focused, .password-field:focused {
+    -fx-background-color: white;
+    -fx-border-color: #1a73e8;
+    -fx-effect: dropshadow(three-pass-box, rgba(26,115,232,0.2), 5, 0, 0, 0);
+}
+
+/* Buttons */
+.button {
+    -fx-cursor: hand;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-padding: 10px 20px;
+    -fx-transition: 0.2s;
+}
+
+.primary-button {
+    -fx-background-color: #1a73e8;
+    -fx-text-fill: white;
+}
+
+.primary-button:hover {
+    -fx-background-color: #1557b0;
+}
+
+.secondary-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #1a73e8;
+    -fx-border-color: #dadce0;
+    -fx-border-radius: 8px;
+}
+
+.secondary-button:hover {
+    -fx-background-color: #f8f9fa;
+    -fx-border-color: #1a73e8;
+}
+
+/* Chat Specific */
+.chat-area {
+    -fx-background-color: white;
+    -fx-background-radius: 8px;
+    -fx-border-color: #e8eaed;
+    -fx-border-radius: 8px;
+    -fx-padding: 5px;
+}
+
+.chat-area .content {
+    -fx-background-color: white;
+}
+
+.message-box {
+    -fx-background-color: #f8f9fa;
+    -fx-padding: 15px;
+    -fx-border-color: #dadce0 none none none;
+}
+
+.sidebar {
+    -fx-background-color: white;
+    -fx-border-color: none #e8eaed none none;
+    -fx-padding: 15px;
+}
+
+.user-item {
+    -fx-padding: 10px;
+    -fx-background-radius: 6px;
+}
+
+.user-item:hover {
+    -fx-background-color: #f1f3f4;
+}
+
+.status-online {
+    -fx-fill: #34a853;
+}
+
+.status-offline {
+    -fx-fill: #dadce0;
+}
+
+.upload-button {
+     -fx-background-color: #34a853;
+     -fx-text-fill: white;
+}
+
+.upload-button:hover {
+     -fx-background-color: #2d8e47;
+}
+
+.history-button {
+     -fx-background-color: #fbbc04;
+     -fx-text-fill: white;
+}
+
+.history-button:hover {
+     -fx-background-color: #e5a900;
+}
